@@ -25,4 +25,4 @@ classification across 89k-word dictionary in 0.0434 seconds at average.
 
 ### Videos 
 
-* ![video 1](https://youtu.be/J8ABQBM1RJs)
+* [Video 1](https://youtu.be/J8ABQBM1RJs)

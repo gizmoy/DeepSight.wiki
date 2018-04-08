@@ -3,12 +3,7 @@
 ## Introduction 
 
 DeepSight is an application which helps to recognize text on images in real time. 
-This academic project utilizes latest trends and discoveries in Deep Learning and Computer Vision. 
-DeepSight uses two Convolutional Neural Networks as two main components of the processing pipeline. 
-Former is a cheap but precise text agnostic detector. Later is a strong word classificator. 
-
-## Abstract
-
+This academic project utilizes latest trends and discoveries in Deep Learning and Computer Vision.
 The whole pipeline is implemented as a combination of two convolutional neural networks, the first of which is
 an agnostic text detector and the other is a strong word classificator. 
 The learning process of the second network was carried out in an incremental manner on 
